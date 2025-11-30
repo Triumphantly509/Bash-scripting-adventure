@@ -1,0 +1,2 @@
+find: ‘/usr/lib/modules/6.6.87.2-microsoft-standard-WSL2/lost+found’: Permission denied
+find: ‘game’: No such file or directory

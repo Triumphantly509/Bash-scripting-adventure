@@ -1,0 +1,11 @@
+Networking
+
+Networking is the process of connecting computers, devices, and systems to share data, resources, and services. It allows communication between people and machines across local or global distances. Through networking, users can exchange files, access shared printers, browse the internet, and collaborate in real time. Modern organizations depend heavily on networks for daily operations and communication.
+
+A basic computer network consists of devices like computers, routers, switches, and servers. These devices are connected through physical media such as cables or wireless technologies like Wi-Fi. Networks can be classified based on size and scope, such as LAN (Local Area Network), WAN (Wide Area Network), or MAN (Metropolitan Area Network). Each type serves a specific purpose depending on the number of users and geographical area covered.
+
+Networking operates through specific rules known as protocols. The most common protocol suite is TCP/IP, which defines how data is packaged, addressed, transmitted, and received. When you send an email or visit a website, your computer uses these protocols to communicate efficiently with another device. Layers such as the physical, data link, network, and application layers organize how this communication happens, ensuring reliability and security.
+
+In today’s world, networking plays a critical role in nearly every industry. Businesses use networks to connect offices, store data in the cloud, and support remote work. The Internet — the largest global network — has revolutionized education, healthcare, and communication. Without networking, many essential technologies like online banking, video conferencing, and social media would not exist.
+
+As technology evolves, networking continues to advance with trends like 5G, software-defined networking (SDN), and cloud computing. These innovations provide faster speeds, better security, and greater flexibility. Learning the fundamentals of networking is essential for anyone interested in IT, as it forms the foundation of how modern systems communicate and operate in a connected world.
