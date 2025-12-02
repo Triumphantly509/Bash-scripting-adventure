@@ -998,3 +998,181 @@ vi test.py
 cd test
 ls
 cat test.py 
+ls
+cd scripting/
+ls
+touch nginx_test.sh
+nano nginx_test.sh 
+chmod +x nginx_test.sh 
+./nginx_test.sh 
+ls
+nano conditional_statement.sh
+clear
+pwd
+ls
+git init
+git remote add origin https://github.com/Triumphantly509/Bash-scripting-adventure.git
+git add .
+git commit -m "first"
+git config --global user.email "clegpeter07@gmail.com"
+git config --global user.name "Triumphantly509"
+git add .
+git commit -m "scripts"
+git branch
+git branch -M main
+git branch
+git push -u origin main
+clear
+ls
+pwd
+mkdir scripting
+cd scripting/
+nano variable.sh
+chmod +X variable.sh 
+ls -al
+ls
+./variable.sh
+chmod +x variable.sh 
+ls -al
+./variable.sh 
+nano variable.sh 
+./variable.sh 
+nano variable.sh 
+nano input.sh
+chmod +x input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano display env.py
+mv display env.py display_env.py
+mv display\env.py display_env.py
+ls
+touch display_env.py
+cp -r env.py display_env.py 
+cat display_env.py 
+cp display env.py display_env.py 
+cp -r display env.py display_env.py 
+cp display env.py /home/training/scripting/display_env.py 
+cat display env.py 
+cp display env.py display_env.py 
+ls
+rm display
+ls
+cp env.py display_env.py 
+cat display_env.py 
+cat env.py 
+nano env.py 
+rm env.py 
+nano display_env.py 
+chmod +x display_env.py 
+./display_env.py 
+nano display_env.py 
+./display_env.py 
+nano display_env.py 
+./display_env.py 
+ls
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+./input.sh 
+nano input.sh 
+nano math.sh
+chmod +x math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+uname -a
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+./math.sh 
+nano math.sh 
+nano asking_for_filename.sh
+chmod +x asking_for_filename.sh 
+./asking_for_filename.sh 
+nano asking_for_filename.sh
+./asking_for_filename.sh 
+nano system_info.sh
+chmod +x system_info.sh 
+./system_info.sh 
+nano system_info.sh
+./system_info.sh 
+ls
+./asking_for_filename.sh 
+./display_env.py 
+./input.sh 
+./math.sh 
+./system_info.sh 
+./variable.sh 
+ls
+mkdir conditional_statement
+ls
+hostname
+uname -a
+who
+whoami
+id
+id root
+id training
+su
+command -v vim
+vim version
+vim
+ls
+cd scripting/
+ls
+vim conditional_statement
+nano conditional_statement
+ls
+cat conditional_statement
+ls
+vim conditional_statement
+vi conditional_statement
+vim conditional_statement
+cd conditional_statement/
+ls
+cd ..
+ls
+rm conditional_statement
+mv conditional_statement conditional_statement
+ls
+nano conditional_statement
+vim conditional_statement
+vim testvim.sh
+ls
+chmod +x testvim.sh 
+./testvim.sh 
+vim testvim.sh 
+./testvim.sh 
+vim testvim.sh 
+./testvim.sh 
+vim testvim.sh 
+./testvim.sh 
+vim testvim.sh 
+./testvim.sh 
+vim testvim.sh 
+./testvim.sh 
+vim testvim.sh 
